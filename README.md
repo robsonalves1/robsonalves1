@@ -1,7 +1,8 @@
-<!--
-# Hi there! 👋 I'm Robson
-I'm a **Computer Science** student who loves turning real-world problems into impactful projects.
-### 🛠️ Tech Stack
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=ffffff&random=false&width=435&height=40&lines=Hello+I'm+Robson+Parreiras!+%E2%98%95%F0%9F%92%BB%F0%9F%8C%9F" alt="Typing SVG">
+  </a>
+</p>
 
 **Languages:**
 <p align="left">
@@ -24,11 +25,20 @@ I'm a **Computer Science** student who loves turning real-world problems into im
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" />
 </p>
 
----
-
-### 🌍 Languages
+### Languages
 * 🇧🇷 **Portuguese:** Native
 * 🇺🇸 **English:** Advanced (C1)
+
+<!--
+# Hi there! 👋 I'm Robson
+I'm a **Computer Science** student who loves turning real-world problems into impactful projects.
+### 🛠️ Tech Stack
+
+
+
+---
+
+
 
 ---
 
